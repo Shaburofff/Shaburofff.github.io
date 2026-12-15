@@ -18,7 +18,7 @@ nav {
 nav a { color: #4a4a4a; margin-right: 16px; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 
-.right { float: right; margin-left: 16px; max-width: 280px; border: 2px solid #d8cfc0; border-radius: 6px; }
+.right { float: right; margin-left: 16px; width: 50%; max-width: none; border: 2px solid #d8cfc0; border-radius: 6px; }
 
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .grid img { width: 100%; display: block; border-radius: 6px; }
