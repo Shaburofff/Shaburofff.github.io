@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Обзор игр">
+    <title>Мои игры — Об игре</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="world.html">Об игре</a>
+        <a href="gallery.html">Галерея</a>
+    </nav>
+
+    <h1>Об игре</h1>
+    <h2 id="witcher">The Witcher 3</h2>
+    <img src="cover.jpg" alt="Обложка Witcher 3" class="right">
+    <p>Роль Геральта, охотника на монстров. Мир огромный, сюжет взрослый,
+       музыка запоминается. Картинка справа обтекается текстом через float.</p>
+    <p>Второй абзац тоже обтекает. Побочные квесты не хуже основного.</p>
+
+    <h3>Почему она</h3>
+    <ul>
+        <li>Сильный сюжет</li>
+        <li>Живые персонажи</li>
+        <li>Атмосфера</li>
+    </ul>
+
+    <!-- Мини-инструмент: сюда работают 3 JS-сценария -->
+    <h2 id="tools">Инструмент для текста</h2>
+    <p>Вставьте любой текст и нажмите кнопку — скрипт обработает его.</p>
+    <textarea id="input" rows="4" placeholder="Введите текст..."></textarea>
+    <div class="btns">
+        <button id="long">Убрать слова > 7 букв</button>
+        <button id="freq">Самая частая буква</button>
+        <button id="digits">Удалить цифры</button>
+    </div>
+    <p>Результат: <span id="output" class="out">—</span></p>
+
+    <p>Вернуться <a href="#witcher">к началу</a> ·
+       <a href="gallery.html">галерея</a> ·
+       <a href="https://ru.wikipedia.org/wiki/Ведьмак_3:_Дикая_Охота" target="_blank">Вики</a></p>
+</body>
+</html>
